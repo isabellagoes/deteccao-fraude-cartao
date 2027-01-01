@@ -1,0 +1,10 @@
+# Dados brutos e versões compactadas
+*.csv
+*.csv.gz
+*.zip
+
+# Arquivos locais do notebook e do ambiente Python
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
